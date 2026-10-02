@@ -1,6 +1,8 @@
 <resources>
     <string name="app_name">Voice Notify</string>
     <string name="settings_intro">Choose what your phone should say. Charging updates are announced at each new 10% level, with an estimated time when Android provides one.</string>
+    <string name="background_setup_hint">For reliable alerts, allow Voice Notify to run in the background. On Vivo phones, enable Auto-start and allow background activity for this app in Settings; menu names vary by software version.</string>
+    <string name="open_battery_settings">Open battery optimization settings</string>
     <string name="welcome_on_boot">Say welcome when the phone starts</string>
     <string name="welcome_on_unlock">Speak the welcome message when the phone is unlocked</string>
     <string name="goodbye_on_shutdown">Say goodbye when Android shuts down</string>

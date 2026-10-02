@@ -25,3 +25,5 @@ cd android
 ```
 
 Install `android/app/build/outputs/apk/debug/app-debug.apk` from Android Studio or with `adb install`. Launch the app once after installation and grant notification permission so Android can display its ongoing charging-monitor notification. Battery monitoring and boot messages require the app not to be force-stopped in Android settings.
+
+For reliable background alerts on Vivo devices, enable Auto-start and allow Voice Notify to run in the background in the phone's app/battery settings. Also remove Voice Notify from battery optimization if the phone offers that setting. Menu names vary by Funtouch OS version. Android and device vendors can still delay or stop background work; shutdown speech is best-effort and cannot be guaranteed by Android apps.

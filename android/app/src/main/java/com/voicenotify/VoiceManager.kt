@@ -89,8 +89,8 @@ class VoiceManager(context: Context) : TextToSpeech.OnInitListener {
 
     companion object {
         private const val TAG = "VoiceNotifyTTS"
-        const val BOOT_BROADCAST_TIMEOUT_MS = 1500L
-        const val SHUTDOWN_BROADCAST_TIMEOUT_MS = 1500L
+        const val BOOT_BROADCAST_TIMEOUT_MS = 8000L
+        const val SHUTDOWN_BROADCAST_TIMEOUT_MS = 8000L
 
         fun speakOnce(context: Context, text: String, onDone: () -> Unit = {}) {
             val speaker = VoiceManager(context)

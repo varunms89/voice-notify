@@ -24,6 +24,19 @@
             android:layout_marginBottom="24dp"
             android:text="@string/settings_intro" />
 
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="@string/background_setup_hint" />
+
+        <Button
+            android:id="@+id/btn_battery_settings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="@string/open_battery_settings" />
+
         <com.google.android.material.materialswitch.MaterialSwitch
             android:id="@+id/switch_welcome"
             android:layout_width="match_parent"

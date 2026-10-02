@@ -46,7 +46,11 @@ class VoiceService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        return START_NOT_STICKY
+        if (!preferences.areChargeUpdatesEnabled() && !preferences.isFullEnabled()) {
+            stopSelf(startId)
+            return START_NOT_STICKY
+        }
+        return START_STICKY
     }
 
     private fun handleBattery(intent: Intent) {

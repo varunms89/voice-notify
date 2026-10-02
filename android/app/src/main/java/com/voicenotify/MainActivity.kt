@@ -5,6 +5,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
+import android.provider.Settings
 import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
@@ -41,6 +42,9 @@ class MainActivity : AppCompatActivity() {
         loadSettings()
 
         findViewById<Button>(R.id.btn_save_settings).setOnClickListener { saveSettings() }
+        findViewById<Button>(R.id.btn_battery_settings).setOnClickListener {
+            startActivity(Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS))
+        }
         findViewById<Button>(R.id.btn_test_welcome).setOnClickListener {
             saveSettings()
             VoiceManager.speakOnce(this, welcomeMessage.text.toString().trim())
