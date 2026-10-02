@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.aar
+*.jar
+*.jks
+*.keystore
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.iax
+*.idt
+*.ipk
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if adding web dashboard later)
+node_modules/
+dist/
+.env.local
+
+# IDEs
+.vscode/
+.project
+.classpath
+*.log
