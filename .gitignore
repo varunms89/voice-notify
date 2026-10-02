@@ -4,6 +4,7 @@ build/
 *.apk
 *.aar
 *.jar
+!android/gradle/wrapper/gradle-wrapper.jar
 *.jks
 *.keystore
 

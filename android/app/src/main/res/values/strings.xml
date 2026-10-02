@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Voice Notify</string>
+    <string name="settings_intro">Choose what your phone should say. Charging updates are announced at each new 10% level, with an estimated time when Android provides one.</string>
+    <string name="welcome_on_boot">Say welcome when the phone starts</string>
+    <string name="welcome_on_unlock">Speak the welcome message when the phone is unlocked</string>
+    <string name="goodbye_on_shutdown">Say goodbye when Android shuts down</string>
+    <string name="goodbye_on_lock">Speak the goodbye message when the phone is locked</string>
+    <string name="charge_updates">Speak battery level while charging</string>
+    <string name="full_charge_announcement">Announce when fully charged</string>
+    <string name="settings_welcome_hint">Welcome message</string>
+    <string name="settings_goodbye_hint">Goodbye message</string>
+    <string name="test_welcome">Test welcome voice</string>
+    <string name="test_goodbye">Test goodbye voice</string>
+    <string name="btn_save">Save settings</string>
+    <string name="toast_saved">Settings saved</string>
+    <string name="settings_required">Please enter both voice messages.</string>
+    <string name="charging_channel_name">Charging voice updates</string>
+    <string name="charging_notification">Monitoring battery while charging</string>
+    <string name="unlock_channel_name">Unlock welcome</string>
+    <string name="unlock_monitor_notification">Ready to speak your welcome message when unlocked</string>
+    <string name="battery_charging">Battery is at %1$d%%.</string>
+    <string name="battery_charging_calculating">Battery is at %1$d%%. Calculating the time remaining to full.</string>
+    <string name="battery_full">Your battery is fully charged.</string>
+    <plurals name="battery_charging_with_time">
+        <item quantity="one">Battery is at %1$d%%. Estimated time until full is %2$d minute.</item>
+        <item quantity="other">Battery is at %1$d%%. Estimated time until full is %2$d minutes.</item>
+    </plurals>
+</resources>
